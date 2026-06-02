@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "StayEase",
+    "slug": "stayease-booking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0E7C66"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bogsangit.stayease"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0E7C66"
+      },
+      "package": "com.bogsangit.stayease"
+    },
+    "web": {}
+  }
+}
